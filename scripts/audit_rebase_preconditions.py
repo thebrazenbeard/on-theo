@@ -13,6 +13,8 @@ if str(REPO_ROOT) not in sys.path:
 from tools.on_theo_registry.rebase_preconditions import RebaseAuditError, audit_rebase_preconditions
 
 
+import utils.transport
+import utils.session
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Audit divergent extension bases for referential precondition equivalence."
